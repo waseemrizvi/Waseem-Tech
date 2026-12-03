@@ -1,2 +1,4 @@
-print("Hello Waseem!")
-print("My first GitHub project")
+name = input("Enter your name: ")
+
+print("Welcome to GitHub", name)
+print("I am learning Python and Git!")
